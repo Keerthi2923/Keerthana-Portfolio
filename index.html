@@ -360,6 +360,70 @@ alert("About, Skills and Projects sections will be added in the next step.");
 }
 
 </script>
+  <!-- ================= CONTACT SECTION ================= -->
+
+<section style="padding:80px 10%;background:#050816;">
+
+<h2 style="text-align:center;font-size:40px;color:#00e5ff;margin-bottom:40px;">
+📞 Contact Me
+</h2>
+
+<div class="glass" style="text-align:center;">
+
+<p style="font-size:18px;line-height:2;">
+
+📧 Email: keethana@example.com <br><br>
+
+💼 LinkedIn: linkedin.com/in/keethana <br><br>
+
+💻 GitHub: github.com/keethana
+
+</p>
+
+</div>
+
+<br><br>
+
+<div style="text-align:center;color:#aaa;">
+
+✨ Designed & Built by <b>Keerthana Chandrasekaran</b>
+
+</div>
+
+</section>
+
+<!-- ================= FLOATING EFFECT ================= -->
+
+<script>
+
+// Floating background particles (stars upgrade)
+
+const starContainer = document.createElement("div");
+document.body.appendChild(starContainer);
+
+for(let i=0;i<80;i++){
+
+let star = document.createElement("div");
+
+star.style.position = "fixed";
+
+star.style.width = "2px";
+star.style.height = "2px";
+
+star.style.background = "white";
+
+star.style.left = Math.random()*100 + "vw";
+star.style.top = Math.random()*100 + "vh";
+
+star.style.opacity = Math.random();
+
+star.style.animation = "twinkle 2s infinite alternate";
+
+document.body.appendChild(star);
+
+}
+
+</script>
 
 </body>
 
