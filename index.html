@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Keerthana Chandrasekaran | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#050816;
+color:white;
+overflow-x:hidden;
+
+}
+
+/* Background */
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:
+
+linear-gradient(rgba(5,8,22,.85),rgba(5,8,22,.9)),
+
+url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1600&q=80");
+
+background-size:cover;
+
+background-position:center;
+
+text-align:center;
+
+padding:20px;
+
+}
+
+.glass{
+
+background:rgba(255,255,255,.08);
+
+padding:50px;
+
+border-radius:25px;
+
+backdrop-filter:blur(15px);
+
+box-shadow:0 0 30px rgba(0,255,255,.2);
+
+max-width:850px;
+
+}
+
+h1{
+
+font-size:60px;
+
+margin-bottom:15px;
+
+}
+
+span{
+
+color:#00e5ff;
+
+}
+
+#typing{
+
+font-size:28px;
+
+color:#8be9fd;
+
+height:40px;
+
+margin:20px 0;
+
+font-weight:bold;
+
+}
+
+p{
+
+font-size:18px;
+
+line-height:1.8;
+
+color:#ddd;
+
+}
+
+button{
+
+margin-top:35px;
+
+padding:15px 35px;
+
+font-size:18px;
+
+border:none;
+
+border-radius:40px;
+
+background:#00e5ff;
+
+cursor:pointer;
+
+font-weight:bold;
+
+transition:.4s;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="glass">
+
+<h1>
+
+Hi, I'm
+
+<br>
+
+<span>Keerthana Chandrasekaran</span>
+
+</h1>
+
+<div id="typing"></div>
+
+<p>
+
+B.Tech Information Technology Student
+
+<br><br>
+
+Passionate about Python, Artificial Intelligence,
+
+Data Science and Modern Web Development.
+
+</p>
+
+<button onclick="scrollToSection()">
+
+Explore Portfolio 🚀
+
+</button>
+
+</div>
+
+</section>
+
+<script>
+
+const text=[
+
+"Python Developer",
+
+"Data Science Enthusiast",
+
+"Future Software Engineer",
+
+"Web Developer"
+
+];
+
+let i=0;
+
+let j=0;
+
+let current="";
+
+let deleting=false;
+
+function type(){
+
+current=text[i];
+
+document.getElementById("typing").innerHTML=current.substring(0,j);
+
+if(!deleting){
+
+j++;
+
+if(j>current.length){
+
+deleting=true;
+
+setTimeout(type,1000);
+
+return;
+
+}
+
+}else{
+
+j--;
+
+if(j==0){
+
+deleting=false;
+
+i=(i+1)%text.length;
+
+}
+
+}
+
+setTimeout(type,deleting?60:120);
+
+}
+
+type();
+
+function scrollToSection(){
+
+alert("About, Skills and Projects sections will be added in the next step.");
+
+}
+
+</script>
+
+</body>
+
+</html>
